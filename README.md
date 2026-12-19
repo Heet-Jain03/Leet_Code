@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Heet-Jain03/Leet_Code/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Heet-Jain03/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Heet-Jain03/Leet_Code/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/Heet-Jain03/Leet_Code/tree/master/0844-backspace-string-compare) |
 ## Sliding Window
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Heet-Jain03/Leet_Code/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Heet-Jain03/Leet_Code/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/Heet-Jain03/Leet_Code/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/Heet-Jain03/Leet_Code/tree/master/0844-backspace-string-compare) |
 | [0905-sort-array-by-parity](https://github.com/Heet-Jain03/Leet_Code/tree/master/0905-sort-array-by-parity) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Heet-Jain03/Leet_Code/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/Heet-Jain03/Leet_Code/tree/master/0844-backspace-string-compare) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Heet-Jain03/Leet_Code/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Prefix Sum
 |  |
@@ -200,4 +203,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Heet-Jain03/Leet_Code/tree/master/0069-sqrtx) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Heet-Jain03/Leet_Code/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
