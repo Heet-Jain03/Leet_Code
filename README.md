@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Heet-Jain03/Leet_Code/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Heet-Jain03/Leet_Code/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Heet-Jain03/Leet_Code/tree/master/0367-valid-perfect-square) |
+| [0507-perfect-number](https://github.com/Heet-Jain03/Leet_Code/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Heet-Jain03/Leet_Code/tree/master/0509-fibonacci-number) |
 ## Sorting
 |  |
